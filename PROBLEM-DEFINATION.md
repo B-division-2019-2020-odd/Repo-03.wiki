@@ -10,6 +10,13 @@
 
 ### 4). users:
 
-|QUESTIONS SUCH AS| ANSWERS | BBJECTIVES | FUNCTIONS | CONSTRAINTS |  
-|
+|QUESTIONS SUCH AS          | ANSWERS    | OBJECTIVES | FUNCTIONS | CONSTRAINTS |  
+|---------------------------|------------|------------|-----------|-------------|
+|What is the size of machine|     5*5    |            |           |      yes    |
+|what is the time taken for the task completion?|App 4 months| | yes | |
+|what is the mode of operation| automatic | yes | | | 
+|what is the cost of the machine | 6000-8000 | | | yes |
+|what is the source of energy| electricity |yes | | |
+|what is the weight of machine| 1.5 kg | | | yes |
+|safety/ warranty | yes ( 5 months) | yes | | |  
 
