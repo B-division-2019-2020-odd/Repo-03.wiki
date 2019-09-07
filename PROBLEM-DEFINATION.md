@@ -14,7 +14,7 @@
 |-----|---------------------------|------------|------------|-----------|-------------|
 |1.|  What is the size of machine|      4*4    |            |           |      yes    |
 |2.| what is the time taken for the task completion?| App 4 months| | yes | | 
-|3.| what is the cost of the machine |  6000-8000 | | | yes |
+|3.| what is the cost of the machine |  4000-5000 | | | yes |
 |4.| what is the source of energy|  electricity |yes | | |
 |5.| what is the weight of machine| 1.5 kg | | | yes |
 |6.| warranty |  yes ( 5 months) | yes | | |  
@@ -24,4 +24,28 @@
 |10.|back up system|  yes | yes | | |
 |11.|Indoor/Outdoor|Indoor|yes| | |
 |12.|what is the task of the machine | cleaning white board | | yes | |
+|13.|speed/time consuming|yes|yes| | |
+|14.|user friendly|yes| yes| | |
+|15.|shape of the machine fitting board| rectangular| | | yes|
+
+
+|SI.no| observations from survey| Requirements|
+|-----|-------------------------|-------------|
+|1.|mode of operations| it should be portable|
+|2.|cost of the machine | it should not cross mre than 5000|
+|3.|size of the board | 4*4feet|
+|4.|mode of energy| only electricity|
+|5.|weight of the machine |not cross more than 1.5Kg| 
+
+
+Identify clients objectives:-
+
+|SI.no|Objectives          |
+|-----|--------------------|
+|1.   |speed/time consuming|
+|2.   |back up system|
+|3.   |user friendly|
+|5.   |kind of machine|
+|6.   |safe usage|
+
 
