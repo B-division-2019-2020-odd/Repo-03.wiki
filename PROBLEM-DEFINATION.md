@@ -20,3 +20,5 @@
 |what is the weight of machine| 1.5 kg | | | yes |
 |safety/ warranty | yes ( 5 months) | yes | | |  
 
+|what is the 
+
