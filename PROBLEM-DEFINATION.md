@@ -10,15 +10,18 @@
 
 ### 4). users:
 
-|QUESTIONS SUCH AS          | ANSWERS    | OBJECTIVES | FUNCTIONS | CONSTRAINTS |  
-|---------------------------|------------|------------|-----------|-------------|
-|What is the size of machine|     5*5    |            |           |      yes    |
-|what is the time taken for the task completion?|App 4 months| | yes | |
-|what is the mode of operation| automatic | yes | | | 
-|what is the cost of the machine | 6000-8000 | | | yes |
-|what is the source of energy| electricity |yes | | |
-|what is the weight of machine| 1.5 kg | | | yes |
-|safety/ warranty | yes ( 5 months) | yes | | |  
-
-|what is the 
+|Si.no|QUESTIONS SUCH AS          | ANSWERS    | OBJECTIVES | FUNCTIONS | CONSTRAINTS |  
+|-----|---------------------------|------------|------------|-----------|-------------|
+|1.|  What is the size of machine|      4*4    |            |           |      yes    |
+|2.| what is the time taken for the task completion?| App 4 months| | yes | | 
+|3.| what is the cost of the machine |  6000-8000 | | | yes |
+|4.| what is the source of energy|  electricity |yes | | |
+|5.| what is the weight of machine| 1.5 kg | | | yes |
+|6.| warranty |  yes ( 5 months) | yes | | |  
+|7.| indicators| yes| |yes| |
+|8.|mode of the machine |  portable | yes | | |
+|9.|safe usage | yes | yes | | |
+|10.|back up system|  yes | yes | | |
+|11.|Indoor/Outdoor|Indoor|yes| | |
+|12.|what is the task of the machine | cleaning white board | | yes | |
 
