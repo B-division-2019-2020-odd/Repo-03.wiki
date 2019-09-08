@@ -30,11 +30,141 @@ v) Time saving project.
 
 vi) no external devices are used here to control it.
 
-vii) useful in colleges and school applications. 
+vii) useful in colleges and school applications.
 
-## BLOCK DIAGRAM
+###  [Resource1](https://www.researchgate.net/publication/322357266_Automatic_Whiteboard_Cleaner_Using_Microcontroller_Based_Rack_and_Pinion_Mechanism)
+### [Resource2](https://www.researchgate.net/publication/270100929_Development_of_an_Automatic_Board_Cleaning_system_using_Microcontroller)
+ ### [Resource2](https://nevonprojects.com/automatic-blackboard-whiteboard-cleaner-system/)
+
+
+## [Block diagram](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFUPONHFdFchEdhnZPXVhFvXFOQYknGPr5BDBGlBJiNGNG4xqG)
+
+![Block diagram](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFUPONHFdFchEdhnZPXVhFvXFOQYknGPr5BDBGlBJiNGNG4xqG)
+
+##  Problem Identification 
+
+1. The time consumes in hand erasing is more.
+
+2. The problem of dust in hand erasing affect the human being. 
+
+3. Hand erasing requires human power thus wastage of human energy.
+
+  ## Solution of the Problem 
+
+1. In this automatic blackboard duster the time require in erasing is very less as compare to hand erasing.
+
+2. The problem of dust in automatic blackboard duster is controlled by the use of vacuum cleaner.
+ 
+3. By automation of erasing mechanism, human energy can be saved.
 
 
 
+## Parts Required:-
 
+| SI.no  |     Name       |
+|--------|----------------|
+|1.      |     White board|
+|2.      | Motor|
+|3.      | Frame|
+|4.      |  Duster|
+|5.      |   Steel rod|
+|6.      |    Guide ways|
+|7.      |     Wheels|
+
+![](https://image3.slideserve.com/5572217/slide1-n.jpg)
+![](https://image.slidesharecdn.com/dcmotor-150620170553-lva1-app6891/95/dcmotor-8-638.jpg?cb=1434820029)
+![](https://image.slidesharecdn.com/linearmotionguidewayswithoutvdo-141208090449-conversion-gate01/95/linear-motion-guideways-10-638.jpg?cb=1418029602)
   
+## Construction of an automatic black board cleaner.
+
+Step-1 : In the construction of automatic blackboard duster the board is supported on a wood frame
+
+Step-2 : Two steel rods are placed at the top and bottom of frame in         horizontal direction.
+
+Step-3 : And two guide ways are fixed top and bottom of the black board for supporting the wheels.
+
+Step-4: A duster is mounted vertically on these two steel rods.
+
+Step-5 : The motor is fixed in the middle of the duster.the motor connected to the wheel axils through the gear drives.The wheels running on the guide ways.
+
+Step-6 : The power supply to the motor by the external source (battery). The switch circuit provided for to and fro motion of the duster.
+
+## Specifications for white board
+
+|weight         | Dimensions    |
+|---------------|---------------|	
+|1.5 kg 	|	4*4.5ft |	
+
+
+## Motor
+
+|Type  |Ampere|  volt|
+|------|------|------|
+| Dc   |   1  |   5  | 
+
+## Duster 
+|Length  |  Width|
+|--------|-------|
+|        |       |
+	
+|S. No. 	|	Parts 	|	Quantity |
+|---------------|---------------|----------------| 
+|1 		|Blackboard 	|	1 |
+|2 		|Motor 		|2| 
+|3 		|Duster 		|1 |
+|4 		|Frame 		|1 |
+|5 		|Steel rod 	|	2| 
+|6 		|Guide ways 	|	2| 
+|7 		|wheels 	|	2| 
+
+## =>Problem Identification:-
+ 1. The time consumes in hand erasing is more.
+
+ 2. The problem of dust in hand erasing affect the human being.
+
+ 3. Hand erasing requires human power thus wastage of human energy.
+
+## Solution of the Problem :-
+
+1.In this automatic blackboard duster the time require in erasing is very less as compare to hand erasing. 
+
+2. The problem of dust in automatic blackboard duster is controlled by the use of vacuum cleaner. 
+
+3. By automation of erasing mechanism, human energy can be saved.
+
+
+## Materials required:-
+Blackboard
+ 
+Chain
+ 
+Sprocket Motor
+ 
+Bearings
+
+Steel rod
+
+Duster
+ 
+Frame
+
+Switch         
+
+## Motions Common motions permitted by bearings are:
+
+•  axial rotation e.g. shaft rotation
+
+•  linear motion e.g. drawer
+
+•  spherical rotation e.g. ball and socket joint
+
+•  hinge motion e.g. door, elbow, knee
+
+![](https://image.slidesharecdn.com/automaticwhiteboardcleaner1-170528050957/95/automatic-white-board-cleaner-7-638.jpg?cb=1495948304)
+
+
+
+	
+	
+
+
