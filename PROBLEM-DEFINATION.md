@@ -48,4 +48,9 @@ Identify clients objectives:-
 |5.   |kind of machine|
 |6.   |safe usage|
 
+|OBJECTIVES | Stability | Affordable | user friendly |
+|-----------|-----------|------------|---------------|
+|Stability |****|1|1|
+|Affordable|0|****|1|
+|user freindly|0|0|****|
 
