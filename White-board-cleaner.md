@@ -162,9 +162,11 @@ Switch
 
 ![](https://image.slidesharecdn.com/automaticwhiteboardcleaner1-170528050957/95/automatic-white-board-cleaner-7-638.jpg?cb=1495948304)
 
-
-
 	
-	
+## SYSTEM COMPONENTS
+System components This system is designed considering the present scenario of white boards. It
+consists of seven main components. They are dc gear motors, arduino UNO, motor driver, wooden
+block, duster holders, dusters, rack &amp; pinion mechanism, AC to DC converter and whiteboard
+surface.
 
-
+![](https://www.researchgate.net/profile/Moudud_Ahmad2/publication/322357266/figure/fig1/AS:581191421923328@1515578241324/Arduino-UNO-Microcontroller-Fig2-Motor-driver.png)
