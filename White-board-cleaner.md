@@ -170,3 +170,97 @@ block, duster holders, dusters, rack &amp; pinion mechanism, AC to DC converter 
 surface.
 
 ![](https://www.researchgate.net/profile/Moudud_Ahmad2/publication/322357266/figure/fig1/AS:581191421923328@1515578241324/Arduino-UNO-Microcontroller-Fig2-Motor-driver.png)
+
+## => Keywords
+
+Automation
+
+Whiteboard cleaner
+
+Arduino, rack
+
+pinion mechanism
+
+
+## Why did i decide to make it ?
+
+This indeed saves our valuable and precious time
+
+We can do the cleaning work ,merely by using automatic board cleaner
+
+It is highly usefull,as it possess various advantage.
+
+## ADVANTAGES
+
+ITS CONSTRUCTION IS SIMPLE
+
+LOW COST
+
+PORTABLE SIZE AND EASILY TRANSPORTABLE
+
+LESS MANUAL WORK
+
+## PARTS USED IN AUTOMATIC WHITE BOARD CLEANER
+
+WHITE BOARD
+
+FRAME
+
+BEARINGS
+
+SHAFT
+
+CHAIN
+
+SPROCKET
+
+DUSTER
+
+HANDWHEEL
+
+BEVEL GEAR
+
+## => Bibliography 
+
+[http://www.patentbuddy.com/Patent/5216776#sthash.BRYvDfX2.du ](http://www.patentbuddy.com/Patent/5216776#sthash.BRYvDfX2.du )
+
+Machine Design, R.S. Khurmi& J. K. Gupta, Fourteenth Edition
+  
+[http://en.wikipedia.org/wiki/automaticduster](http://en.wikipedia.org/wiki/automaticduster)  
+
+ Rolland L. Schlik, 'Automatic Blackboard Eraser', Patent US3858265 A, 1975
+ 
+ [http://ip.com/patfam/en/43366824](http://ip.com/patfam/en/43366824)
+
+ [http://www.freepatentsonline.com/6948210.html ](http://www.freepatentsonline.com/6948210.html )
+
+## => BIBLOGRAPHY
+
+[http://www.freepatentsonline.com/6948210.html](http://www.freepatentsonline.com/6948210.html)
+
+[ www.miksch.de/cam-gears]( www.miksch.de/cam-gears)
+
+Rolland L. Schlik, 'Automatic Blackboard Eraser', Patent US3858265 A, 1975
+
+[ www.miksch.de/cam-gears]( www.miksch.de/cam-gears)
+
+[http://en.wikipedia.org/wiki/automaticduster](http://en.wikipedia.org/wiki/automaticduster)
+
+## => BIBLOGRAPHY
+
+(:https://www.researchgate.net/publication/322357266_Automatic_Whiteboard_Cleaner_Using _Microcontroller_Based_Rack_and_Pinion_Mechanism)
+
+(:https://www.researchgate.net/publication/270100929_Development_of_an_Automatic_Board _Cleaning_system_using_Microcontroller)
+
+(: https://nevonprojects.com/automatic-blackboard-whiteboard-cleaner-system/)
+
+(:https://www.academia.edu/31774528/Development_of_an_Automatic_Board_Cleaning_system_using_Microcontroller)
+
+(:https://www.academia.edu/31774528/Development_of_an_Automatic_Board_Cleaning_system_using_Microcontroller)
+
+(: https://www.irjet.net/archives/V6/i4/IRJET-V6I4350.pdf)
+
+
+
+
+
