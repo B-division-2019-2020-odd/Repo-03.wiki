@@ -248,9 +248,9 @@ Rolland L. Schlik, 'Automatic Blackboard Eraser', Patent US3858265 A, 1975
 
 ## => BIBLOGRAPHY
 
-(:https://www.researchgate.net/publication/322357266_Automatic_Whiteboard_Cleaner_Using _Microcontroller_Based_Rack_and_Pinion_Mechanism)
+(:https://www.researchgate.net/publication/322357266_Automatic_Whiteboard_Cleaner_Using_Microcontroller_Based_Rack_and_Pinion_Mechanism)
 
-(:https://www.researchgate.net/publication/270100929_Development_of_an_Automatic_Board _Cleaning_system_using_Microcontroller)
+(:https://www.researchgate.net/publication/270100929_Development_of_an_Automatic_Board_Cleaning_system_using_Microcontroller)
 
 (: https://nevonprojects.com/automatic-blackboard-whiteboard-cleaner-system/)
 
