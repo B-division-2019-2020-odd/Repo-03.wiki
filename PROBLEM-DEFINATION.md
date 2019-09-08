@@ -10,8 +10,8 @@
 
 ### 4). users:
 
-|Si.no|QUESTIONS SUCH AS          | ANSWERS    | OBJECTIVES | FUNCTIONS | CONSTRAINTS |  
-|-----|---------------------------|------------|------------|-----------|-------------|
+|Si.no|QUESTIONS SUCH AS                      | ANSWERS                        | OBJECTIVES | FUNCTIONS | CONSTRAINTS |  
+|-----|---------------------------------------|--------------------------------|------------|-----------|-------------|
 |1.|  What is the size of machine|      4*4    |            |           |      yes    |
 |2.| what is the time taken for the task completion?| App 4 months| | yes | | 
 |3.| what is the cost of the machine |  4000-5000 | | | yes |
@@ -48,9 +48,44 @@ Identify clients objectives:-
 |5.   |kind of machine|
 |6.   |safe usage|
 
-|OBJECTIVES | Stability | Affordable | user friendly |
-|-----------|-----------|------------|---------------|
-|Stability |****|1|1|
-|Affordable|0|****|1|
-|user freindly|0|0|****|
+|OBJECTIVES | Stability | Affordable | user friendly |score|
+|-----------|-----------|------------|---------------|-----|
+|Stability |****|1|1|2|
+|Affordable|0|****|1|1|
+|user freindly|0|0|****|0|
 
+## Objectives
+
+|SI.no|Objectives|
+|-----|----------|
+|1|user friendly|
+|2|Indoor/Outdoor|
+|3|mode of operations|
+|4|back up system|
+
+## Problem definition version 1.1:-
+
+Design a machine which is portable, and the machine should be battery operated and the machine must be user friendly and safe (easy) to use, it should fit in indoor.
+
+## Constraints
+|SI.no|constraints|
+|-----|-----------|
+|1|Weight of the machine|
+|2|budget |
+|3|shape of the machine|
+
+Problem definition version 1.2:-
+
+Design an automated white board cleaner whose weight should not exceed 1.5 kg and the given budget should not exceed 4000-5000, and the shape of the machine should fit the rectangural white board of 4*4 feet 
+
+## Establish function
+|Si.no|Functions|
+|-----|---------|
+|1|duration|
+|2|task of the machine|
+|3|indicators|
+
+Problem definition version 1.3:-
+Design an automated white board cleaner that s the duration to prepare the kit will be 4 months, and task of machine is to clean the board in all directions and indicators will helps to know by beeping it is on and the work has been started and if it is charging also it indicates.
+
+ 
