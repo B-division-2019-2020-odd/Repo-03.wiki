@@ -74,7 +74,7 @@ Design a machine which is portable, and the machine should be battery operated a
 |2|budget |
 |3|shape of the machine|
 
-Problem definition version 1.2:-
+## Problem definition version 1.2:-
 
 Design an automated white board cleaner whose weight should not exceed 1.5 kg and the given budget should not exceed 4000-5000, and the shape of the machine should fit the rectangural white board of 4*4 feet 
 
@@ -85,7 +85,7 @@ Design an automated white board cleaner whose weight should not exceed 1.5 kg an
 |2|task of the machine|
 |3|indicators|
 
-Problem definition version 1.3:-
+## Problem definition version 1.3:-
 Design an automated white board cleaner that s the duration to prepare the kit will be 4 months, and task of machine is to clean the board in all directions and indicators will helps to know by beeping it is on and the work has been started and if it is charging also it indicates.
 
  
