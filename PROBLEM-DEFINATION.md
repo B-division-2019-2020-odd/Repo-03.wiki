@@ -18,12 +18,13 @@
 |4.|indicators| yes| |yes| |
 |5.|portable|yes|yes | | |
 |6.|safe usage | yes | yes | | |
-|7.|battery back up system|  yes | yes | | |
-|8.|user friendly|yes| yes| | |
-|9.|shape of the machine fitting board| rectangular| | | yes|
-|10.|material of the white board | magnetic| | |yes |
-|11.|task of the machine |accuracy in cleaning | | yes| |
-|12.|chemical agents to remove any permanent marker | yes| |yes| |
+|7.|user friendly|yes| yes| | |
+|8.|shape of the machine fitting board| rectangular| | | yes|
+|9.|material of the white board | magnetic| | |yes |
+|10.|task of the machine |accuracy in cleaning | | yes| |
+|11.|chemical agents to remove any permanent marker | yes| |yes| |
+|12.|stability| yes| yes| | |
+|13.| affordable| yes| yes| | |
 
 |SI.no| observations from survey| Requirements|
 |-----|-------------------------|-------------|
