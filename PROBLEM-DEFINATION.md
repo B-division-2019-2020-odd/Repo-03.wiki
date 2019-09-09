@@ -42,11 +42,10 @@ Identify clients objectives:-
 
 |SI.no|Objectives          |
 |-----|--------------------|
-|1.   |speed/time consuming|
-|2.   |back up system|
+|1.   |stability|
+|2.   |affordable|
 |3.   |user friendly|
-|5.   |kind of machine|
-|6.   |safe usage|
+|4.   |safe usage|
 
 |OBJECTIVES | Stability | Affordable | user friendly |score|
 |-----------|-----------|------------|---------------|-----|
