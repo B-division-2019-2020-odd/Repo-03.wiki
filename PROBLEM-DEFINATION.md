@@ -22,16 +22,15 @@
 |8.|user friendly|yes| yes| | |
 |9.|shape of the machine fitting board| rectangular| | | yes|
 |10.|material of the white board | magnetic| | |yes |
-|11.|source of energy| electricity| | | yes|
-
+|11.|task of the machine |accuracy in cleaning | | yes| |
+|12.|chemical agents to remove any permanent marker | yes| |yes| |
 
 |SI.no| observations from survey| Requirements|
 |-----|-------------------------|-------------|
-|2.|cost of the machine | it should not cross mre than 5000|
+|1.|cost of the machine | it should not cross mre than 5000|
+|2.|weight of the machine |not cross more than 1.5Kg| 
 |3.|size of the board | 2*3feet|
-|4.|source of energy| only electricity|
-|5.|weight of the machine |not cross more than 1.5Kg| 
-
+|4.|material of the white board |magnet|
 
 Identify clients objectives:-
 
@@ -80,8 +79,11 @@ Design an automated white board cleaner whose size of the board is 2*3 feet and 
 |Si.no|Functions|
 |-----|---------|
 |1|indicators|
+|2|accuracy in cleaning |
+|3|chemical agents to remove any permanent marker
+
 
 ## Problem definition version 1.3:-
-Design an automated white board cleaner that s the duration to prepare the kit will be 4 months, and task of machine is to clean the board in all directions and indicators will helps to know by beeping it is on and the work has been started and if it is charging also it indicates.
+Design an automated white board, indicators will helps to know by beeping it is on and the work has been started and if it is charging also it indicatesand there should be more accuracy in cleaning in all possible ways,and using of chemical agents to clean any permanent marker stain to clean properly.
 
  
