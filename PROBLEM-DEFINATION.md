@@ -45,7 +45,7 @@ Identify clients objectives:-
 |1.   |stability|
 |2.   |affordable|
 |3.   |user friendly|
-|4.   |safe usage|
+|4.   ||
 
 |OBJECTIVES | Stability | Affordable | user friendly |score|
 |-----------|-----------|------------|---------------|-----|
