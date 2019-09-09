@@ -4,11 +4,11 @@
 ## CASE STUDY:-
 ### 1). Need statement."white board cleaner".
 
-### 2). designers:
-###  
-### 3). clients:
+### 2). designer:SAMEER
+  
+### 3). clients:RAHUL 
 
-### 4). users:
+### 4). users:VINAY,RAHUL.c
 
 |Si.no|QUESTIONS SUCH AS                      | ANSWERS                        | OBJECTIVES | FUNCTIONS | CONSTRAINTS |  
 |-----|---------------------------------------|--------------------------------|------------|-----------|-------------|
