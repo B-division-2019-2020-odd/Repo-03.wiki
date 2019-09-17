@@ -14,7 +14,11 @@ Design a machine which is stable, and the machine should be affordable and the m
 
 # FUNCTIONS OF THE SYSTEM:-
 |SL.NO|FUNCTIONS|
-|1.|Cleaning of 
+|-----|---------|
+|1.|Indicators|
+|2.|accuracy in cleaning|
+|3.|cleaning agents to remove any permanent marker| 
+
 
 
 
