@@ -25,6 +25,7 @@
 |11.|chemical agents to remove any permanent marker | yes| |yes| |
 |12.|stability| yes| yes| | |
 |13.| affordable| yes| yes| | |
+|14.| battery back up system| yes|yes| | |
 
 |SI.no| observations from survey| Requirements|
 |-----|-------------------------|-------------|
