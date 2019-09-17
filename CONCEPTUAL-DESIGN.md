@@ -27,3 +27,9 @@ Design a machine which is stable, and the machine should be affordable and the m
 
 
 
+
+
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/1.jpg?raw=true)
+
+
+
