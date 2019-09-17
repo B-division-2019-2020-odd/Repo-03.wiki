@@ -12,4 +12,9 @@ Design a machine which is stable, and the machine should be affordable and the m
 # BLACK BOX:-
 
 
+# FUNCTIONS OF THE SYSTEM:-
+|SL.NO|FUNCTIONS|
+|1.|Cleaning of 
+
+
 
