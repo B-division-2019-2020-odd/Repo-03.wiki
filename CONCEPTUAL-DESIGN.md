@@ -23,6 +23,7 @@ Design a machine which is stable, and the machine should be affordable and the m
 
 # FUNCTION TREE
 
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(4).png?raw=true)
 
 
 
