@@ -11,6 +11,8 @@ Design a machine which is stable, and the machine should be affordable and the m
 
 # BLACK BOX:-
 
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(40).png?raw=true)
+
 
 # FUNCTIONS OF THE SYSTEM:-
 |SL.NO|FUNCTIONS|
@@ -18,6 +20,8 @@ Design a machine which is stable, and the machine should be affordable and the m
 |1.|Indicators|
 |2.|accuracy in cleaning|
 |3.|cleaning agents to remove any permanent marker| 
+
+# FUNCTION TREE
 
 
 
