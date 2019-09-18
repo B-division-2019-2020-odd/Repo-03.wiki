@@ -39,7 +39,7 @@ Design a machine which is stable, and the machine should be affordable and the m
 ## FRAME WORK-2
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/1.jpg?raw=true)
 ## FRAME WORK-3 
-![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/IMG_20190917_201020.JPG?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/IMG_8552.jpg?raw=true)
 ## FRAME WORK-4 
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/IMG_8551%20(1).jpg?raw=true)
 
