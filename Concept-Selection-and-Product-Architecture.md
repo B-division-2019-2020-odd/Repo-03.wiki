@@ -1,2 +1,35 @@
-### PRIORITISED OBJECTVE
-1. 
+### PRIORITIZED OBJECTIVE
+1. Stability
+2. Affordable
+3. User friendly
+4. Battery backup
+5. Cost
+### WEIGHTAGE FOR THE STANDARD OBJECTIVE
+|Objecitve|Weightage|
+|--|--|
+|stability||
+|Affordable||
+|User friendly||
+|Battery backup||
+|Cost||
+### PUGH CHART
+|Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|--|--|--|--|--|
+|stability|||||
+|Affordable|||||
+|User friendly|||||
+|Battery backup|||||
+|Cost|||||
+|+score|||||
+|-score|||||
+|Total|||||
+## The best concept selected is 
+### JUSTIFICATIONS
+|Design No.|Objectives|Score given|Justifications|
+ |--|--|--|--|
+ |1|stability|||
+ ||Affordable|||
+ ||User friendly|||
+ ||Battery backup|||
+ ||Cost|||
+
