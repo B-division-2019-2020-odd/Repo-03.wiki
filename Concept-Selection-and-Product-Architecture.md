@@ -23,7 +23,7 @@
 |+score|||||
 |-score|||||
 |Total|||||
-## The best concept selected is 
+## THE BEST CONCEPT SELECTED IS :
 ### JUSTIFICATIONS
 |Design No.|Objectives|Score given|Justifications|
  |--|--|--|--|
