@@ -5,7 +5,7 @@
 4. Battery backup
 5. Cost
 ### WEIGHTAGE FOR THE STANDARD OBJECTIVE
-|Objecitve|Weightage|
+|Objective|Weightage|
 |--|--|
 |stability||
 |Affordable||
@@ -28,6 +28,21 @@
 |Design No.|Objectives|Score given|Justifications|
  |--|--|--|--|
  |1|stability|||
+ ||Affordable|||
+ ||User friendly|||
+ ||Battery backup|||
+ ||Cost|||
+|2|stability|||
+ ||Affordable|||
+ ||User friendly|||
+ ||Battery backup|||
+ ||Cost|||
+|3|stability|||
+ ||Affordable|||
+ ||User friendly|||
+ ||Battery backup|||
+ ||Cost|||
+|4|stability|||
  ||Affordable|||
  ||User friendly|||
  ||Battery backup|||
