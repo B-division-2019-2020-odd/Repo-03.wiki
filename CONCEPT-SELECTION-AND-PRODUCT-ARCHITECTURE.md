@@ -25,11 +25,11 @@
 ### JUSTIFICATIONS
 |Design No.|Objectives|Score given|Justifications|
  |--|--|--|--|
- |1|stability|+9||
- ||Affordable|+7||
- ||User friendly|0||
- ||Battery backup|+9||
-|2|stability|+9||
+ |1|stability|+9|More stable as there is simple mechanism|
+ ||Affordable|+7|Less number of parts are used,cost is comparitvely less|
+ ||User friendly|0|Mechanism is comparitively same|
+ ||Battery backup|+9|Since one battery is sufficient to perform the work |
+|2|stability|+9|chain mechanism|
  ||Affordable|+7||
  ||User friendly|-8||
  ||Battery backup|+9||
