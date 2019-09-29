@@ -7,19 +7,19 @@
 ### WEIGHTAGE FOR THE STANDARD OBJECTIVE
 |Objective|Weightage|
 |--|--|
-|stability||
-|Affordable||
-|User friendly||
-|Battery backup||
-|Cost||
+|stability|8|
+|Affordable|7|
+|User friendly|8|
+|Battery backup|9|
+|Cost|4|
 ### PUGH CHART
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |--|--|--|--|--|
-|stability||||DATUM|
-|Affordable||||DATUM|
-|User friendly||||DATUM|
-|Battery backup||||DATUM|
-|Cost||||DATUM|
+|stability|+|||DATUM|
+|Affordable|+|||DATUM|
+|User friendly|++|||DATUM|
+|Battery backup|+|||DATUM|
+|Cost|+|||DATUM|
 |+score|||||
 |-score|||||
 |Total|||||
