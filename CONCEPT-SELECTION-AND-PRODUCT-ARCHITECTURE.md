@@ -29,14 +29,14 @@
  ||Affordable|+7|Less number of parts are used,cost is comparitvely less|
  ||User friendly|0|Mechanism is comparitively same|
  ||Battery backup|+9|Since one battery is sufficient to perform the work |
-|2|stability|+9|chain mechanism|
- ||Affordable|+7||
- ||User friendly|-8||
- ||Battery backup|+9||
-|3|stability|+9||
- ||Affordable|-7||
- ||User friendly|+8||
- ||Battery backup|+9|| 
+|2|stability|+9|Because of Horizontal chain mechanism |
+ ||Affordable|+7|Easily we can get the parts which are needed|
+ ||User friendly|-8|Operating is bit difficult as there is need to control two chains through motors|
+ ||Battery backup|+9|since there is continuous DC supply inspite of battery|
+|3|stability|+9|highly stable because of two racks used|
+ ||Affordable|-7|parts needed are more so cost is comparitively more|
+ ||User friendly|+8|complex mechanism|
+ ||Battery backup|+9|single battery is used to do work| 
 |4|stability|-|DATUM|
  ||Affordable|-|DATUM|
  ||User friendly|-|DATUM|
