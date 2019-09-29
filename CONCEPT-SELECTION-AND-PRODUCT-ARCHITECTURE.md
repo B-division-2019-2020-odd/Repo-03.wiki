@@ -15,14 +15,14 @@
 ### PUGH CHART
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |--|--|--|--|--|
-|stability|+|||DATUM|
-|Affordable|+|||DATUM|
-|User friendly|0|||DATUM|
-|Battery backup|+|||DATUM|
-|Cost|+|||DATUM|
-|+score|28|||-|
-|-score|0|||-|
-|Total|28|||-|
+|stability|+|-|+|DATUM|
+|Affordable|+|-|-|DATUM|
+|User friendly|0|+|+|DATUM|
+|Battery backup|+|-|+|DATUM|
+|Cost|+|-|-|DATUM|
+|+score|28|-28|25|-|
+|-score|0|+9|-11|-|
+|Total|28|-19|14|-|
 ## THE BEST CONCEPT SELECTED IS :
 ### JUSTIFICATIONS
 |Design No.|Objectives|Score given|Justifications|
