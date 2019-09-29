@@ -15,11 +15,11 @@
 ### PUGH CHART
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |--|--|--|--|--|
-|stability|||||
-|Affordable|||||
-|User friendly|||||
-|Battery backup|||||
-|Cost|||||
+|stability||||DATUM|
+|Affordable||||DATUM|
+|User friendly||||DATUM|
+|Battery backup||||DATUM|
+|Cost||||DATUM|
 |+score|||||
 |-score|||||
 |Total|||||
