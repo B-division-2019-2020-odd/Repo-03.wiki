@@ -4,6 +4,7 @@
 3. User friendly
 4. Battery backup 
 ### WEIGHTAGE FOR THE STANDARD OBJECTIVE
+
 |Objective|Weightage|
 |--|--|
 |stability|9|
