@@ -21,25 +21,25 @@
 |-score|0|-16|-8|-|
 |Total|25|1|18|-|
 ## THE BEST CONCEPT SELECTED IS : DESIGN IDEA 1
-
+# ![](https://github.com/B-division-2019-2020-odd/Repo-03/raw/master/IMG_8538.jpg?raw=true)
 ### JUSTIFICATIONS
 |Design No.|Objectives|Score given|Justifications|
  |--|--|--|--|
- |1|stability|||
- ||Affordable|||
- ||User friendly|||
- ||Battery backup|||
-|2|stability|||
- ||Affordable|||
- ||User friendly|||
- ||Battery backup|||
-|3|stability|||
- ||Affordable|||
- ||User friendly|||
- ||Battery backup||| 
-|4|stability|||
- ||Affordable|||
- ||User friendly|||
- ||Battery backup|||
+ |1|stability|+9||
+ ||Affordable|+7||
+ ||User friendly|0||
+ ||Battery backup|+9||
+|2|stability|+9||
+ ||Affordable|+7||
+ ||User friendly|-8||
+ ||Battery backup|+9||
+|3|stability|+9||
+ ||Affordable|-7||
+ ||User friendly|+8||
+ ||Battery backup|+9|| 
+|4|stability|-|DATUM|
+ ||Affordable|-|DATUM|
+ ||User friendly|-|DATUM|
+ ||Battery backup|-|DATUM|
  
 
