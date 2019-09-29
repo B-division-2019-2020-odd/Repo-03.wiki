@@ -17,12 +17,12 @@
 |--|--|--|--|--|
 |stability|+|||DATUM|
 |Affordable|+|||DATUM|
-|User friendly|++|||DATUM|
+|User friendly|0|||DATUM|
 |Battery backup|+|||DATUM|
 |Cost|+|||DATUM|
-|+score|||||
-|-score|||||
-|Total|||||
+|+score|28|||-|
+|-score|0|||-|
+|Total|28|||-|
 ## THE BEST CONCEPT SELECTED IS :
 ### JUSTIFICATIONS
 |Design No.|Objectives|Score given|Justifications|
