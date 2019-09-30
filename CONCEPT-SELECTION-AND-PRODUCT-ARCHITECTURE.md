@@ -45,4 +45,16 @@
 
 ## CLUSTERING OF SUB-FUNCTIONS INTO SUB SYSTEM IN GLASS BOX/FUNCTIONAL TREE
  
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(48).png?raw=true)
+
+## LIST OF SUB SYSTEM
+
+|SI.NO|SUB SYSTEM|
+|-----|----------|
+|1|indicators|
+|2|accuracy in cleaning|
+|3|use of chemical reagents|
+
+## SYSTEM INTERACTION DETAILS TABLE
+interaction details
 
