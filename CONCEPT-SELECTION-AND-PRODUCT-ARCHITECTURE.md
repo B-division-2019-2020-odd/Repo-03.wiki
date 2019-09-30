@@ -24,7 +24,7 @@
 ## THE BEST CONCEPT SELECTED IS : DESIGN IDEA 1
 # ![](https://github.com/B-division-2019-2020-odd/Repo-03/raw/master/IMG_8538.jpg?raw=true)
 ### JUSTIFICATIONS
-|Design No.|Objectives|Score given|Justifications|
+ |Design No.|Objectives|Score given|Justifications|
  |--|--|--|--|
  |1|stability|+9|More stable as there is simple mechanism|
  ||Affordable|+7|Less number of parts are used,cost is comparitvely less|
@@ -69,17 +69,32 @@
 
 ## CHART
 
-### BUTTON INPUT 
+###  INDICATORS
 
-|interactions|cleansing action|task completion|
+|interactions|accuracy in cleaning|use of chemical reagents|
 |------------|----------------|---------------|
-|energy interactions|yes|yes|
-|data interaction|yes|no|
-|material interaction|no|No|
-|spatial interaction|Yes|no|
+|energy interactions|||
+|data interaction|||
+|material interaction|||
+|spatial interaction|||
 
-by referring this we can tell that the transmission of power is taking place to clean white
-board
+by referring this we can tell that the transmission of power is taking place to clean white board.Indicators helps to indicate the completion and beginning of the task. the liquid filled in the container is used by the spray. spatial interaction exists between all the systems. 
 
+### ACCURACY IN CLEANING 
+|interaction|indicators|use of chemical reagents|
+|--|--|--|
+|energy interactions|||
+|data interaction|||
+|material interaction|||
+|spatial interaction|||
+
+
+### USE OF CHEMICAL REAGENTS
+|interaction|indicators|accuracy in cleaning|
+|--|--|--|
+|energy interactions|||
+|data interaction|yes||
+|material interaction|||
+|spatial interaction|||
 
 
