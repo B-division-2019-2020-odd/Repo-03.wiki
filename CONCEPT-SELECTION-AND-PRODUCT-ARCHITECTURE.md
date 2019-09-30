@@ -78,7 +78,7 @@
 |material interaction|no|No|
 |spatial interaction|Yes|no|
 
-by referring this we call tell that the transmission of power is taking place to clean white
+by referring this we can tell that the transmission of power is taking place to clean white
 board
 
 
