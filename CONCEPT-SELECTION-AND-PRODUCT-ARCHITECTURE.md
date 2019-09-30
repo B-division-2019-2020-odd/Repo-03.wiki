@@ -73,28 +73,28 @@
 
 |interactions|accuracy in cleaning|use of chemical reagents|
 |------------|----------------|---------------|
-|energy interactions|||
-|data interaction|||
-|material interaction|||
-|spatial interaction|||
+|energy interactions|yes|yes|
+|data interaction|yes|no|
+|material interaction|no|no|
+|spatial interaction|yes|no|
 
 by referring this we can tell that the transmission of power is taking place to clean white board.Indicators helps to indicate the completion and beginning of the task. the liquid filled in the container is used by the spray. spatial interaction exists between all the systems. 
 
 ### ACCURACY IN CLEANING 
 |interaction|indicators|use of chemical reagents|
 |--|--|--|
-|energy interactions|||
-|data interaction|||
-|material interaction|||
-|spatial interaction|||
+|energy interactions|yes|no|
+|data interaction|yes|yes|
+|material interaction|no|yes|
+|spatial interaction|no|yes|
 
 
 ### USE OF CHEMICAL REAGENTS
 |interaction|indicators|accuracy in cleaning|
 |--|--|--|
-|energy interactions|||
-|data interaction|yes||
-|material interaction|||
-|spatial interaction|||
+|energy interactions|no|yes|
+|data interaction|no|no|
+|material interaction|no|yes|
+|spatial interaction|no|no|
 
 
