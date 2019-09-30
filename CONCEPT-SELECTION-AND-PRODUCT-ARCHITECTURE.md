@@ -57,10 +57,13 @@
 
 ## SYSTEM INTERACTION DETAILS TABLE
 ## interaction details
- materials interaction: liquid sprays from the wiper to the board
- energy interaction: electrical energy is converted mechanical energy which in turns produces linear motion.
- data interaction: signals that indicates complication of sub system.
 
+
+ materials interaction: liquid sprays from the wiper to the board
+
+ energy interaction: electrical energy is converted mechanical energy which in turns produces linear motion.
+
+ data interaction: signals that indicates complication of sub system.
 
 
 
