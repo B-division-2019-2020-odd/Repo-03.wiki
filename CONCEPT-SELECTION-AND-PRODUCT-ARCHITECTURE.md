@@ -33,14 +33,16 @@
 |2|stability|+9|Because of Horizontal chain mechanism |
  ||Affordable|+7|Easily we can get the parts which are needed|
  ||User friendly|-8|Operating is bit difficult as there is need to control two chains through motors|
- ||Battery backup|+9|since there is continuous DC supply inspite of battery|
+ ||Battery backup|+9|since there is continuous DC supply in spite of battery|
 |3|stability|+9|highly stable because of two racks used|
- ||Affordable|-7|parts needed are more so cost is comparitively more|
+ ||Affordable|-7|parts needed are more so cost is comparatively more|
  ||User friendly|+8|complex mechanism|
  ||Battery backup|+9|single battery is used to do work| 
 |4|stability|-|DATUM|
  ||Affordable|-|DATUM|
  ||User friendly|-|DATUM|
  ||Battery backup|-|DATUM|
+
+## CLUSTERING OF SUB-FUNCTIONS INTO SUB SYSTEM IN GLASS BOX/FUNCTIONAL TREE
  
 
