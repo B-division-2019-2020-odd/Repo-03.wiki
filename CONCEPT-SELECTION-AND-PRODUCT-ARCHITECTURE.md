@@ -64,6 +64,22 @@
  energy interaction: electrical energy is converted mechanical energy which in turns produces linear motion.
 
  data interaction: signals that indicates complication of sub system.
+ 
+ SPATIAL INTERACTIONS: geometrical dimensions, degrees of freedom, tolerance and constraints that must be maintained between subsystems  
+
+## CHART
+
+### BUTTON INPUT 
+
+|interactions|cleansing action|task completion|
+|------------|----------------|---------------|
+|energy interactions|yes|yes|
+|data interaction|yes|no|
+|material interaction|no|No|
+|spatial interaction|Yes|no|
+
+by referring this we call tell that the transmission of power is taking place to clean white
+board
 
 
 
