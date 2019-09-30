@@ -88,6 +88,8 @@ by referring this we can tell that the transmission of power is taking place to 
 |material interaction|no|yes|
 |spatial interaction|no|yes|
 
+by referring this we can tell that the transmission of power is taking place to clean white board.accuracy in cleaning is required to complete the task.
+
 
 ### USE OF CHEMICAL REAGENTS
 |interaction|indicators|accuracy in cleaning|
@@ -97,4 +99,4 @@ by referring this we can tell that the transmission of power is taking place to 
 |material interaction|no|yes|
 |spatial interaction|no|no|
 
-
+by referring this we can tell that the transmission of power is taking place to clean white board. chemical reagents are required to wipe permanent marks or stains.
