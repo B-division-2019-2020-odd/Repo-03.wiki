@@ -7,3 +7,4 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(8).png?raw=true)
 # DUSTER
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(17).png?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(19).png?raw=true)
