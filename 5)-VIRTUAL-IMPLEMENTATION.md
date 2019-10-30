@@ -12,3 +12,5 @@
 # DUSTER ASSEMBLY
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(3).png?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(4).png?raw=true)
+# DUSTER PARTS
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(15).png?raw=true)
