@@ -23,3 +23,4 @@
 # ASSEMBLY
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/IMG-20191030-WA0004.jpg?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/IMG-20191030-WA0006.jpg?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/SAM'.jpg?raw=true)
