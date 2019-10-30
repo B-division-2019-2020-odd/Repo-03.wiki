@@ -1,2 +1,3 @@
 # DC
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(6).png?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(7).png?raw=true)
