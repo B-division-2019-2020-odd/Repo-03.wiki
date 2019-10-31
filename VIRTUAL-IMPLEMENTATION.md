@@ -33,6 +33,7 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/FL.png?raw=true)
 ## CIRCUIT DIAGRAM:
 ## BILL OF MATERIALS:
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/BL2.png?raw=true)
 # 4.ASSEMBLY:
 ## 3D DRAWING:
 ##  FLOW CHARTS:
