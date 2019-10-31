@@ -4,7 +4,7 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(22).png?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(14).png?raw=true)
 ##  FLOW CHARTS:
-## CIRCUIT DIAGRAM
+## CIRCUIT DIAGRAM:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/4545455455454545.png?raw=true)
 ## BILL OF MATERIALS:
 # 2.SUB SYSTEM II: Accuracy in cleaning.
@@ -25,6 +25,11 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/FL%201.png?raw=true)
 ## CIRCUIT DIAGRAM:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/motor%20circuit.png?raw=true))
+## BILL OF MATERIALS:
+# 3.SUB SYSTEM III:Cleaning agents to remove any permanent markers.
+## 3D DRAWING:
+##  FLOW CHARTS:
+## CIRCUIT DIAGRAM:
 ## BILL OF MATERIALS:
 
  
