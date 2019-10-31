@@ -8,17 +8,18 @@
 ## BILL OF MATERIALS:
 # 2.SUB SYSTEM II: Accuracy in cleaning.
 ## 3D DRAWING:
-##  DC
+###   DC
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(10).png?raw=true)
  ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(11).png?raw=true)
- ## DUSTER
+  ### DUSTER:
  ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(17).png?raw=true)
  ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(19).png?raw=true)
  ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(20).png?raw=true)
- ## DUSTER PARTS 
+ ###  DUSTER PARTS 
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(16).png?raw=true)
-## SLIDER:
+ ### SLIDER:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/sl.png?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/SD.png?raw=true)
 ## FLOW CHARTS:
 ## CIRCUIT DIAGRAM:
 ## BILL OF MATERIALS:
