@@ -43,8 +43,10 @@
 ### DC ASSEMBLY:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(6).png?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(7).png?raw=true)
-### DUSTER ASSEMBLY
-### FULL ASSEMBLED PART
+### DUSTER ASSEMBLY:
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(3).png?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(4).png?raw=true)
+### FULL ASSEMBLED PART:
 ![](![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/s.png?raw=true) 
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/sav.png?raw=true))
 ##  FLOW CHARTS:
