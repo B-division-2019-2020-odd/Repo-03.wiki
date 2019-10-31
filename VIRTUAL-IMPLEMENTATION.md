@@ -6,3 +6,8 @@
 ## CIRCUIT DIAGRAM
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/4545455455454545.png?raw=true)
 ## BILL OF MATERIALS:
+# 2.SUB SYSTEM II: Accuracy in cleaning.
+## 3D DRAWING:
+## FLOW CHARTS:
+## CIRCUIT DIAGRAM:
+## BILL OF MATERIALS:
