@@ -26,6 +26,7 @@
 ## CIRCUIT DIAGRAM:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/motor%20circuit.png?raw=true))
 ## BILL OF MATERIALS:
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/BL1.png?raw=true)
 # 3.SUB SYSTEM III:Cleaning agents to remove any permanent markers.
 ## 3D DRAWING:
 ##  FLOW CHARTS:
