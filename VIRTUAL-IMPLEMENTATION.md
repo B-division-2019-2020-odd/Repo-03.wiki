@@ -7,6 +7,7 @@
 ## CIRCUIT DIAGRAM:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/4545455455454545.png?raw=true)
 ## BILL OF MATERIALS:
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/BL2.png?raw=true)
 # 2.SUB SYSTEM II: Accuracy in cleaning.
 ## 3D DRAWING:
 ###   DC
@@ -33,7 +34,7 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/FL.png?raw=true)
 ## CIRCUIT DIAGRAM:
 ## BILL OF MATERIALS:
-![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/BL2.png?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/BL3.png?raw=true)
 # 4.ASSEMBLY:
 ## 3D DRAWING:
 ##  FLOW CHARTS:
