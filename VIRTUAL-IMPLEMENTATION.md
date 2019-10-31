@@ -17,12 +17,13 @@
   ### DUSTER:
  ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(17).png?raw=true)
  ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(19).png?raw=true)
- ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(20).png?raw=true)
  ###  DUSTER PARTS 
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(16).png?raw=true)
  ### SLIDER:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/sl.png?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/SD.png?raw=true)
+### PNION:
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/PNI%201.png?raw=true)
 ## FLOW CHARTS:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/FL%201.png?raw=true)
 ## CIRCUIT DIAGRAM:
