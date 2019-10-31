@@ -47,7 +47,7 @@
 ![](![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/s.png?raw=true) 
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/sav.png?raw=true))
 ##  FLOW CHARTS:
-![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/fl%204.png?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/FFFF.png?raw=true)
 ##  CIRCUIT DIAGRAM:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/dsa.png?raw=true)
 ## BILL OF MATERIALS:
