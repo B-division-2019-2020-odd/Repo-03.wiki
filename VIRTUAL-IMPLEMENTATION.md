@@ -38,6 +38,8 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/BL3.png?raw=true)
 # 4.ASSEMBLY:
 ## 3D DRAWING:
+![](![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/s.png?raw=true) 
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/sav.png?raw=true))
 ##  FLOW CHARTS:
 ##  FLOW CHARTS:
 ## BILL OF MATERIALS:
