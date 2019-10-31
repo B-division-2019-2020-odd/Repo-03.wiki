@@ -37,6 +37,7 @@
 ##  FLOW CHARTS:
 ##  FLOW CHARTS:
 ## BILL OF MATERIALS:
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/BL.png?raw=true)
 
  
 
