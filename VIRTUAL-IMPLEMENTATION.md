@@ -34,7 +34,7 @@
 # 3.SUB SYSTEM III:Cleaning agents to remove any permanent markers.
 ## 3D DRAWING:
 ##  FLOW CHARTS:
-![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/FL.png?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/LLLLLLLLL.png?raw=true)
 ## CIRCUIT DIAGRAM:
 ## BILL OF MATERIALS:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/BL3.png?raw=true)
@@ -43,6 +43,7 @@
 ### DC ASSEMBLY:
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(6).png?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(7).png?raw=true)
+### DUSTER ASSEMBLY
 ### FULL ASSEMBLED PART
 ![](![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/s.png?raw=true) 
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/sav.png?raw=true))
