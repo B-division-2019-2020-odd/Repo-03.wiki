@@ -1,4 +1,5 @@
-### a.  Indicators
+#   subsystem 1 :
+##  a.  Indicators
 ##  b. Fabrication plan
   material used are foam board, 2 red LED lights and 2 green LED lights
     In the foam sheet 4 holes are drilled and 2 green and 2 red LED's are attached.
@@ -11,5 +12,5 @@ and if duster is moving in backward direction red LED glows
 
 
 ## photo
-
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/IMG_20191125_120822.jpg?raw=true)
 
