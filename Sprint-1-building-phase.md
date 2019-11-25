@@ -13,4 +13,4 @@ and if duster is moving in backward direction red LED glows
 
 ## photo
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/IMG_20191125_120822.jpg?raw=true)
-
+![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/indicators.jpg?raw=true)
