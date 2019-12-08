@@ -9,6 +9,32 @@ then the led's are connected to bread board from which they works according to p
 again if duster is moving in forward direction green LED glows
 and if duster is moving in backward direction red LED glows
 ## program
+  void setup() {
+  // put your setup code here, to run once:
+  Serial.begin(9600);  
+  pinMode(5,OUTPUT);
+  pinMode(6,OUTPUT);
+  }
+  void loop() {
+  // put your main code here, to run repeatedly:
+  char data;
+ data=Serial.read();
+if(data=='1')
+  {
+    digitalWrite(6,LOW);//green light
+    digitalWrite(5,HIGH);//red light
+ }
+if(data=='2')
+  {
+    digitalWrite(6,LOW);//green light
+    digitalWrite(5,HIGH);//red light
+  }
+ if(data=='3')
+  {
+    digitalWrite(5,LOW);//red light
+    digitalWrite(5,LOW);//red light
+  }
+}
 
 
 ## photo
