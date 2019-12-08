@@ -82,4 +82,4 @@ void loop() {
  DUSTER
 ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/dusterrr.jpg?raw=true)
  MOTOR AND OTHER COMPONENTS
- 
+ ![](https://github.com/B-division-2019-2020-odd/Repo-03/blob/master/motarconstruct.jpg?raw=true)
