@@ -21,18 +21,18 @@ and if duster is moving in backward direction red LED glows
  data=Serial.read();
 if(data=='1')
   {
-    digitalWrite(6,LOW);//green light
-    digitalWrite(5,HIGH);//red light
+    digitalWrite(6,LOW);//green light indicating motion
+    digitalWrite(5,HIGH);//red light indicating non motion
  }
 if(data=='2')
   {
-    digitalWrite(6,LOW);//green light
-    digitalWrite(5,HIGH);//red light
+    digitalWrite(6,LOW);//green light indicating motion
+    digitalWrite(5,HIGH);//red light indicating non motion
   }
  if(data=='3')
   {
-    digitalWrite(5,LOW);//red light
-    digitalWrite(5,LOW);//red light
+    digitalWrite(5,LOW);//red light indicating non motion
+    digitalWrite(5,LOW);//red light indicating non motion
   }
 }
 
