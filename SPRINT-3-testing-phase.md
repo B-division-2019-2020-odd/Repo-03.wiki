@@ -4,3 +4,15 @@ if 1st button is pressed duster moves to and fro based on the delay given (12 se
 ## Integration test result
 
 ## performance test result
+
+We are using LED's to check the motion of the duster.
+
+we used two colour LED's.such as:
+ 
+1.red LED
+
+2.green LED
+
+Basically red LED indicates the duster is in motion.
+
+And green LED indicates the duster is in motion.
